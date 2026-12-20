@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+.env
+.venv/
+venv/
+.vscode/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+instance/

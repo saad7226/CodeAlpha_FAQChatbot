@@ -1,0 +1,66 @@
+[
+  {
+    "question": "What is CodeAlpha?",
+    "answer": "CodeAlpha is a software development organization that provides internship opportunities, hands-on projects, mentorship, and practical industry experience."
+  },
+  {
+    "question": "How can I enroll in a CodeAlpha internship?",
+    "answer": "Apply through the official CodeAlpha website or the application shared for an internship cohort. After your application is reviewed, you may receive an offer letter and project instructions."
+  },
+  {
+    "question": "How many tasks do I need to complete?",
+    "answer": "To be eligible for the internship certificate, complete at least two or three of the four listed tasks from your internship domain. Submitting only one task is considered incomplete."
+  },
+  {
+    "question": "How long does the internship last?",
+    "answer": "The internship duration may vary by cohort. Check your offer letter or the latest task instructions for the specific start date and completion deadline."
+  },
+  {
+    "question": "Can I choose which tasks to complete?",
+    "answer": "Yes. Complete any two or three tasks from the four tasks listed in the Artificial Intelligence internship category."
+  },
+  {
+    "question": "Where should I upload my project source code?",
+    "answer": "Upload the complete source code to GitHub in a public repository named CodeAlpha_ProjectName, such as CodeAlpha_LanguageTranslationTool or CodeAlpha_FAQChatbot."
+  },
+  {
+    "question": "Do I need to post my project on LinkedIn?",
+    "answer": "Yes. Post a clear project video on LinkedIn and include the GitHub repository link. Tag CodeAlpha and share your internship status on LinkedIn."
+  },
+  {
+    "question": "How do I submit my completed task?",
+    "answer": "Submit the completed task only through the official submission form shared in your WhatsApp group. Follow all form instructions carefully."
+  },
+  {
+    "question": "Will I receive a certificate?",
+    "answer": "Eligible interns receive a QR-verified completion certificate and a unique ID certificate after meeting the required task and submission criteria."
+  },
+  {
+    "question": "Can I get a letter of recommendation?",
+    "answer": "A letter of recommendation may be issued based on performance, project quality, consistency, communication, and timely submission."
+  },
+  {
+    "question": "Is there a fee for the internship?",
+    "answer": "Refer to the official offer letter or CodeAlpha contact team for the current application or registration requirements. Avoid sharing payment information with unofficial accounts."
+  },
+  {
+    "question": "What technologies are used in the FAQ chatbot task?",
+    "answer": "A common implementation uses Python, Flask or Django, NLTK or SpaCy for preprocessing, and TF-IDF with cosine similarity to match a user question with the closest FAQ."
+  },
+  {
+    "question": "How does chatbot matching work?",
+    "answer": "The chatbot cleans and tokenizes the FAQ questions and user input, converts text into TF-IDF vectors, calculates cosine similarity, and returns the answer belonging to the closest FAQ."
+  },
+  {
+    "question": "What happens if no FAQ matches?",
+    "answer": "If similarity is below a confidence threshold, the chatbot gives a helpful fallback message and suggests a new topic instead of displaying an unrelated answer."
+  },
+  {
+    "question": "What is the internship deadline?",
+    "answer": "The deadline is provided in your offer letter and task instructions. Complete and submit at least the minimum number of tasks within that stated period."
+  },
+  {
+    "question": "How can I contact CodeAlpha?",
+    "answer": "You can use the official CodeAlpha website or contact details shared in your internship WhatsApp group. The commonly listed website is www.codealpha.tech."
+  }
+]
